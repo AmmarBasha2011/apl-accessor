@@ -1,0 +1,20 @@
+{
+  "name": "accessor",
+  "package": "accessor",
+  "version": "1.0.0",
+  "title": "مكتبة accessor للغة APL",
+  "description": "مكتبة accessor للغة APL. كلمات عربية للغة APL تلف حزمة accessor.",
+  "entry": "accessor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "accessor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "accessor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-accessor"
+}
